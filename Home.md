@@ -22,3 +22,15 @@
 * [管理及内容录入任务分配](https://github.com/XUZIHENG/Web/wiki/task3-------%E7%AE%A1%E7%90%86%E5%8F%8A%E5%86%85%E5%AE%B9%E5%BD%95%E5%85%A5%E4%BB%BB%E5%8A%A1%E5%88%86%E9%85%8D)
 * [项目交付时间及进度安排表](https://github.com/XUZIHENG/Web/wiki/task3%E2%80%94%E2%80%94%E9%A1%B9%E7%9B%AE%E4%BA%A4%E4%BB%98%E6%97%B6%E9%97%B4%E5%8F%8A%E8%BF%9B%E5%BA%A6%E5%AE%89%E6%8E%92%E8%A1%A8)
 * [明确项目完成后的维护责任](https://github.com/XUZIHENG/Web/wiki/task3%E2%80%94%E2%80%94%E6%98%8E%E7%A1%AE%E9%A1%B9%E7%9B%AE%E5%AE%8C%E6%88%90%E5%90%8E%E7%9A%84%E7%BB%B4%E6%8A%A4%E8%B4%A3%E4%BB%BB)
+
+##  Task4 Web应用建模
+* [功能需求建模]
+()
+* [内容建模]
+()
+* [超文本建模]
+()
+* [展示建模]
+()
+* [适应性建模]
+()
