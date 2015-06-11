@@ -27,7 +27,7 @@
 * [功能需求建模]
 (https://github.com/XUZIHENG/Web/wiki/task-4-%E2%80%94%E2%80%94-%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82%E5%BB%BA%E6%A8%A1)
 * [内容建模]
-()
+(https://github.com/XUZIHENG/Web/wiki/task4---%E5%86%85%E5%AE%B9%E5%BB%BA%E6%A8%A1)
 * [超文本建模]
 (https://github.com/XUZIHENG/Web/wiki/task4%E2%80%94%E2%80%94%E8%B6%85%E6%96%87%E6%9C%AC%E5%BB%BA%E6%A8%A1)
 * [展示建模]
