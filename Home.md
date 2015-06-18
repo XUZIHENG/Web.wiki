@@ -36,4 +36,4 @@
 (https://github.com/XUZIHENG/Web/wiki/task-4-%E2%80%94%E2%80%94-%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1)
 
 ##  Task5 Web应用架构
-[架构]()
+[架构](https://github.com/XUZIHENG/Web/wiki/task5%E2%80%94%E2%80%94%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84)
