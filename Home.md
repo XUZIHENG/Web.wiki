@@ -39,4 +39,4 @@
 [架构](https://github.com/XUZIHENG/Web/wiki/task5%E2%80%94%E2%80%94%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84)
 
 ##  Task6 Web应用设计
-[功能设计]()
+* [功能设计]()
