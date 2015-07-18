@@ -46,7 +46,7 @@
 
 ##  Task7 Web应用构建和部署
 * [Web应用构建]()
-* [Web应用部署]()
+* [Web应用部署](https://github.com/XUZIHENG/Web/wiki/task7-web%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2)
 
 ##  Task8 Web应用测试
 * [页面测试]()
