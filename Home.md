@@ -51,5 +51,5 @@
 ##  Task8 Web应用测试
 * [页面测试]()
 * [安全性测试]()
-* [内容测试]()
+* [内容测试](https://github.com/XUZIHENG/Web/wiki/task8%E2%80%94%E2%80%94%E5%86%85%E5%AE%B9%E6%B5%8B%E8%AF%95)
 * [功能测试]()
