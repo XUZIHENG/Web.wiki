@@ -40,7 +40,7 @@
 
 ##  Task6 Web应用设计
 * [功能设计](https://github.com/XUZIHENG/Web/wiki/task-6-%E2%80%94%E2%80%94-%E5%8A%9F%E8%83%BD%E8%AE%BE%E8%AE%A1)
-* [交互设计]()
+* [交互设计](https://github.com/XUZIHENG/Web/wiki/%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1)
 * [展示设计]()
 * [内容设计](https://github.com/XUZIHENG/Web/wiki/Task5-%E5%86%85%E5%AE%B9%E8%AE%BE%E8%AE%A1)
 
@@ -53,4 +53,3 @@
 * [安全性测试]()
 * [内容测试]()
 * [功能测试]()
-
