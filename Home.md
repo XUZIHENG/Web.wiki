@@ -49,7 +49,7 @@
 * [Web应用部署](https://github.com/XUZIHENG/Web/wiki/task7-web%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2)
 
 ##  Task8 Web应用测试
-* [页面测试]()
+* [页面测试](https://github.com/XUZIHENG/Web/wiki/task-8-%E2%80%94%E2%80%94%E9%A1%B5%E9%9D%A2%E6%B5%8B%E8%AF%95)
 * [安全性测试](https://github.com/XUZIHENG/Web/wiki/task8-%E5%AE%89%E5%85%A8%E6%80%A7%E6%B5%8B%E8%AF%95)
 * [内容测试](https://github.com/XUZIHENG/Web/wiki/task8%E2%80%94%E2%80%94%E5%86%85%E5%AE%B9%E6%B5%8B%E8%AF%95)
 * [功能测试]()
