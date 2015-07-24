@@ -52,4 +52,4 @@
 * [页面测试](https://github.com/XUZIHENG/Web/wiki/task-8-%E2%80%94%E2%80%94%E9%A1%B5%E9%9D%A2%E6%B5%8B%E8%AF%95)
 * [安全性测试](https://github.com/XUZIHENG/Web/wiki/task8-%E5%AE%89%E5%85%A8%E6%80%A7%E6%B5%8B%E8%AF%95)
 * [内容测试](https://github.com/XUZIHENG/Web/wiki/task8%E2%80%94%E2%80%94%E5%86%85%E5%AE%B9%E6%B5%8B%E8%AF%95)
-* [功能测试]()
+* [功能测试](https://github.com/XUZIHENG/Web/wiki/%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)
